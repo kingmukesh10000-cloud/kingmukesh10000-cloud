@@ -1,7 +1,7 @@
 <!-- ===================== HEADER BANNER ===================== -->
 <div align="center">
 
-<img src="banner.svg" alt="Mukesh Kumar Thakur banner" width="100%" />
+<img src="" alt="Mukesh Kumar Thakur banner" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1200&color=0EA5E9&center=true&vCenter=true&width=700&height=50&lines=5+Live+Projects+Shipped+%F0%9F%9A%80;Computer+Science+Student;Web+Developer+%7C+Problem+Solver;Consistency+%2B+Learning+%2B+Practice+%3D+Growth" alt="Typing SVG" />
 
