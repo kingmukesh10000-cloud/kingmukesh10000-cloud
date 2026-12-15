@@ -1,11 +1,27 @@
-<h1 align="center">Hi 👋, I'm Mukesh Kumar Thakur</h1>
-<h3 align="center">Undergraduate Student & Aspiring Software Engineer</h3>
+<!-- ===================== HEADER BANNER ===================== -->
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Web+Developer+%7C+Problem+Solver;Consistency+%2B+Learning+%2B+Practice+%3D+Growth" alt="Typing SVG" />
-</p>
+<img src="banner.svg" alt="Mukesh Kumar Thakur banner" width="100%" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1200&color=0EA5E9&center=true&vCenter=true&width=700&height=50&lines=5+Live+Projects+Shipped+%F0%9F%9A%80;Computer+Science+Student;Web+Developer+%7C+Problem+Solver;Consistency+%2B+Learning+%2B+Practice+%3D+Growth" alt="Typing SVG" />
 
+<br/>
+
+<a href="https://mukesh-thakur.com.np/"><img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mukesh-thakur-940a0942b"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mukeshthakur685374@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://wa.me/9779825852438?text=Hi%20Mukesh%2C%20I%27d%20like%20to%20discuss%20a%20project!"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=kingmukesh10000-cloud&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/badge/%F0%9F%93%8D%20Kathmandu,%20Nepal-1E293B?style=flat" alt="Location" />
+<img src="https://img.shields.io/badge/%F0%9F%8E%93%20ISMT%20College-1E293B?style=flat" alt="College" />
+<img src="https://img.shields.io/badge/%F0%9F%92%BC%20Open%20to%20work-16A34A?style=flat" alt="Open to work" />
+
+</div>
+
+<br/>
 
 ---
 
@@ -31,31 +47,26 @@ Fun_fact: "Consistency + Learning + Practice = Growth"
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 ### Languages & Frameworks
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 
 ### Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Community_2026-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Visual_Studio_2026-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
+<img src="https://img.shields.io/badge/Problem_Solving_%26_Coding-FF6F00?style=for-the-badge" />
 
-### Skills
-
-<p>
-  <img src="https://img.shields.io/badge/Problem_Solving_%26_Coding-FF6F00?style=for-the-badge" />
-</p>
+</div>
 
 ### Skills & Technologies
 
@@ -74,69 +85,66 @@ Fun_fact: "Consistency + Learning + Practice = Growth"
 
 ---
 
-## My Projects
+## 🚀 My Projects
 
-### 🌐 My Portfolio Website
-Personal portfolio showcasing my projects, services, skills and education.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-2EA44F?style=flat-square&logo=googlechrome&logoColor=white)](https://mukesh-thakur.com.np/)
-
----
-
-### 🧠 Knowledge Graph Platform
-A knowledge graph platform with an API, database layer, and interactive dashboard / graph visualization.
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[![Live Site](https://img.shields.io/badge/Live_Site-2EA44F?style=flat-square&logo=vercel&logoColor=white)](https://knowledge-graph-platform.vercel.app/index.html)
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/kingmukesh10000-cloud/knowledge-graph-platform)
-
----
-
-### 🧪 Life Care Medical Laboratory
-A web application for managing medical laboratory operations, including patient records, test results, and inventory management.
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[![Live Site](https://img.shields.io/badge/Live_Site-2EA44F?style=flat-square&logo=vercel&logoColor=white)](https://life-care-lab-app.vercel.app)
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/kingmukesh10000-cloud/Life-Care-Medical-Laboratory)
-
----
-
-### 💐 Sayapatri Blooms Flowers
-A flower shop website with an online ordering system, showcasing products and services.
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[![Live Site](https://img.shields.io/badge/Live_Site-2EA44F?style=flat-square&logo=vercel&logoColor=white)](https://sayapatri-blooms-flowers.vercel.app)
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/kingmukesh10000-cloud/Sayapatri_Blooms_Flowers)
-
-
----
-
-### 🥛 Krishna Dudh Dairy
-A dairy management system for tracking milk production, sales, and inventory.
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[![Live Site](https://img.shields.io/badge/Live_Site-2EA44F?style=flat-square&logo=vercel&logoColor=white)](https://krishna-dudh-dairy.vercel.app)
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/kingmukesh10000-cloud/Krishna_Dudh_Dairy)
-
----
-
-### 🔜 Project 5 — Coming Soon
-<!-- Replace this block with your next project, and copy it for more -->
-Description for Project 5.
-
-![Tech](https://img.shields.io/badge/Tech-Add_Here-lightgrey?style=flat-square)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 My Portfolio Website</h3>
+      Personal portfolio showcasing my projects, services, skills and education.<br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br><br>
+      <a href="https://mukesh-thakur.com.np/"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Knowledge Graph Platform</h3>
+      A knowledge graph platform with an API, database layer, and interactive dashboard / graph visualization.<br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br><br>
+      <a href="https://knowledge-graph-platform.vercel.app/index.html"><img src="https://img.shields.io/badge/Live_Site-2EA44F?style=flat-square&logo=vercel&logoColor=white" /></a>
+      <a href="https://github.com/kingmukesh10000-cloud/knowledge-graph-platform"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 Life Care Medical Laboratory</h3>
+      A web application for managing medical laboratory operations, including patient records, test results, and inventory management.<br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br><br>
+      <a href="https://life-care-lab-app.vercel.app"><img src="https://img.shields.io/badge/Live_Site-2EA44F?style=flat-square&logo=vercel&logoColor=white" /></a>
+      <a href="https://github.com/kingmukesh10000-cloud/Life-Care-Medical-Laboratory"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💐 Sayapatri Blooms Flowers</h3>
+      A flower shop website with an online ordering system, showcasing products and services.<br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br><br>
+      <a href="https://sayapatri-blooms-flowers.vercel.app"><img src="https://img.shields.io/badge/Live_Site-2EA44F?style=flat-square&logo=vercel&logoColor=white" /></a>
+      <a href="https://github.com/kingmukesh10000-cloud/Sayapatri_Blooms_Flowers"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🥛 Krishna Dudh Dairy</h3>
+      A dairy management system for tracking milk production, sales, and inventory.<br><br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br><br>
+      <a href="https://krishna-dudh-dairy.vercel.app"><img src="https://img.shields.io/badge/Live_Site-2EA44F?style=flat-square&logo=vercel&logoColor=white" /></a>
+      <a href="https://github.com/kingmukesh10000-cloud/Krishna_Dudh_Dairy"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔜 Project 6 — Coming Soon</h3>
+      <!-- Replace this block with your next project -->
+      Description for the next project.<br><br>
+      <img src="https://img.shields.io/badge/Tech-Add_Here-lightgrey?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -208,7 +216,7 @@ Description for Project 5.
 </table>
 
 <p align="center">
-  <a href="https://wa.me/9779825852438?text=Hi%20Mukesh%2C%20I%27d%20like%20to%20discuss%20a%20project!"><img src="https://img.shields.io/badge/Hire_Me_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://wa.me/9779825852438?text=Hi%20Mukesh%2C%20I%27d%20like%20to%20discuss%20a%20project!"><img src="https://img.shields.io/badge/HIRE_ME_ON_WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 </p>
 
 ---
@@ -229,7 +237,7 @@ Learn → Practice → Build Projects → Solve Problems → Improve Skills → 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kingmukesh10000-cloud&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=kingmukesh10000-cloud&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -237,19 +245,25 @@ Learn → Practice → Build Projects → Solve Problems → Improve Skills → 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/kingmukesh10000-cloud"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://mukesh-thakur.com.np/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mukesh-thakur-940a0942b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.facebook.com/share/1Cg5Axsjnj/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://www.instagram.com/mukesh__thakur10"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://wa.me/9779825852438"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-  <a href="mailto:mukeshthakur685374@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="mailto:muku685374@gmail.com"><img src="https://img.shields.io/badge/Gmail_2-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mukesh-thakur.com.np/"><img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/mukesh-thakur-940a0942b"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/kingmukesh10000-cloud"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:mukeshthakur685374@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:muku685374@gmail.com"><img src="https://img.shields.io/badge/GMAIL_2-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.facebook.com/share/1Cg5Axsjnj/"><img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.instagram.com/mukesh__thakur10"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://wa.me/9779825852438"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 </p>
 
----
+<br/>
 
-<p align="center">
-  💙 Thanks for visiting my profile!<br>
-  <i>"Consistency + Learning + Practice = Growth."</i>
-</p>
+<div align="center">
+
+### 💙 Thanks for visiting!
+
+**Mukesh Kumar Thakur** · Web Developer · BSc (Hons) Computer Science student at ISMT College, Kathmandu<br>
+*"Consistency + Learning + Practice = Growth."*
+
+</div>
+
+<img src="footer.svg" width="100%" alt="footer wave" />
