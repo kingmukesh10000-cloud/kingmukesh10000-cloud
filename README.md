@@ -1,4 +1,4 @@
-<!-- ===================== HEADER BANNER ===================== -->
+<!--===================== HEADER BANNER ===================== -->
 <div align="center">
 
 <img src="docs/banner.svg" alt="Mukesh Kumar Thakur " width="100%" />
